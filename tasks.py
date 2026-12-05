@@ -122,15 +122,5 @@ def plot_probability_3d(ax, model, X, y):
 
 # Task #4, slides 54–57 — optional hook for a saved-state extension
 def draw_frame(ax, state, grid, shape, X, y):
-    """
-    (可选) 任务 4 的扩展：使用保存的权重和偏置状态动态绘制动画帧。
-    此处提供一个基础框架示例。
-    """
-    # 解包权重和偏置
-    weights, biases = state
-
-    # 计算决策边界或概率
-    logits = np.dot(grid, weights) + biases
-
-    # 此处仅为示例占位，具体取决于你的扩展实现逻辑
-    pass
+    # Optional Task 4 extension: use a saved (W,b) pair, without retraining.
+    raise NotImplementedError("Optional TODO: learning animation")
